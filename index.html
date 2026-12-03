@@ -1,37 +1,565 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Matthew Tjandera — IS student at SMU. 1st place hackathon winner, data builder, and AI evaluator. 7 hackathons, 3 finalist placements, 11,000+ students impacted." />
-    <title>Matthew Tjandera — Portfolio</title>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Matthew Tjandera, corrected</title>
+<meta name="description" content="The portfolio of Matthew Tjandera, corrected against the available evidence.">
+<style>
+:root{--bg:#0a0a0b;--panel:#0f0f11;--line:#29292d;--soft:#1b1b1f;--ink:#f3f1ea;--body:#cfcec5;--muted:#a5a49b;--accent:#e8b04b;--sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;--serif:Georgia,"Times New Roman",serif}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:#0a0a0b}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#0a0a0b;padding:10px 14px;font:600 12px/1 var(--mono);z-index:50}
+.skip:focus{left:12px;top:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.site-head{border-bottom:1px solid var(--line);background:var(--bg)}
+@media (min-width:900px){.site-head{position:sticky;top:0;z-index:30}}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;padding:16px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand-mark{font-family:var(--mono);font-size:12px;letter-spacing:.04em;line-height:1;border:1px solid var(--line);padding:8px 7px;color:var(--accent)}
+.brand-txt b{display:block;font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.1em;line-height:1.3;text-transform:uppercase}
+.brand-txt small{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;line-height:1.4}
+.nav{display:flex;flex-wrap:wrap;gap:10px 18px}
+.nav a{font-family:var(--mono);font-size:10px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding-bottom:3px;border-bottom:1px solid transparent;white-space:nowrap}
+.nav a:hover{color:var(--ink);border-bottom-color:var(--accent)}
+.hero{padding:clamp(36px,6vw,80px) 0 0}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0}
+.chip{display:inline-block;border:1px solid var(--accent);color:var(--accent);font-family:var(--mono);font-size:9px;letter-spacing:.15em;text-transform:uppercase;padding:5px 8px;line-height:1;white-space:nowrap}
+h1{margin:clamp(20px,3vw,32px) 0 0;font-size:clamp(52px,11.2vw,146px);line-height:.84;letter-spacing:-.055em;font-weight:600;color:var(--ink)}
+h1 span{display:block}
+h1 .dot{color:var(--accent)}
+.role{margin:clamp(18px,2.5vw,26px) 0 0;font-family:var(--mono);font-size:clamp(10px,1.05vw,12px);letter-spacing:.1em;text-transform:uppercase;line-height:1.9;color:var(--body)}
+.role .sep{color:var(--accent);padding:0 7px}
+.hero-body{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,64px);align-items:end;margin-top:clamp(28px,4vw,46px)}
+.lede{margin:0;font-size:clamp(17px,1.55vw,20px);line-height:1.6;color:var(--body);max-width:38ch}
+.now{margin:0;border-top:1px solid var(--line)}
+.now div{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--soft)}
+.now dt{font-family:var(--mono);font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.now dd{margin:0;font-size:13.5px;line-height:1.5;color:var(--ink)}
+.now .live{color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:clamp(36px,5vw,60px)}
+.stat{background:var(--bg);padding:clamp(20px,3vw,30px) clamp(14px,2vw,24px)}
+.stat-num{display:block;font-family:var(--mono);font-size:clamp(28px,4.4vw,52px);line-height:1;letter-spacing:-.04em;color:var(--ink)}
+.stat-num em{font-style:normal;font-size:.52em;letter-spacing:0;color:var(--accent);margin-left:2px}
+.stat-label{display:block;margin-top:12px;font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);line-height:1.5}
+.stat-note{display:block;margin-top:7px;font-size:12.5px;line-height:1.45;color:var(--body)}
+.stat:first-child .stat-num{color:var(--accent)}
+.section{padding-top:clamp(56px,8vw,104px);scroll-margin-top:84px}
+.sec-head{display:grid;grid-template-columns:48px 1fr auto;gap:14px;align-items:baseline;border-top:1px solid var(--line);padding-top:15px;margin-bottom:clamp(26px,4vw,44px)}
+.sec-no{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.06em}
+.sec-head h2{margin:0;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.17em;text-transform:uppercase;color:var(--ink)}
+.sec-note{font-family:var(--mono);font-size:9.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);text-align:right}
+.intro{font-size:clamp(16px,1.3vw,17.5px);line-height:1.65;color:var(--body);max-width:64ch;margin:0 0 clamp(24px,3vw,36px)}
+.about{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,64px)}
+.about p{margin:0 0 18px;font-size:clamp(16.5px,1.4vw,19px);line-height:1.62;color:var(--body);max-width:60ch}
+.pull{margin:0;border-left:2px solid var(--accent);padding-left:20px}
+.pull .label{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.pull p{margin:0;font-family:var(--serif);font-size:clamp(19px,1.9vw,25px);line-height:1.38;color:var(--ink)}
+.tbl{width:100%;border-collapse:collapse;font-size:14.5px;table-layout:fixed}
+.tbl th{font-family:var(--mono);font-size:9.5px;font-weight:400;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 12px 12px 0;border-bottom:1px solid var(--line)}
+.tbl td{padding:15px 12px 15px 0;border-bottom:1px solid var(--soft);vertical-align:top;color:var(--body);line-height:1.5}
+.tbl td:first-child{color:var(--ink);font-weight:500}
+.tbl .v{font-family:var(--mono);font-size:14px;color:var(--accent);white-space:nowrap;letter-spacing:-.02em}
+.tbl .m{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+.tbl .note{font-size:13px;color:var(--muted);line-height:1.45}
+.ledger th:nth-child(1){width:22%}
+.ledger th:nth-child(2){width:12%}
+.ledger th:nth-child(3){width:13%}
+.ledger th:nth-child(4){width:12%}
+.ledger th:nth-child(5){width:41%}
+.method{margin:18px 0 0;max-width:66ch;font-family:var(--mono);font-size:9.5px;letter-spacing:.03em;line-height:1.8;color:var(--muted)}
+.job{display:grid;grid-template-columns:190px 1fr;gap:clamp(14px,3vw,32px);padding:26px 0;border-top:1px solid var(--soft)}
+.job:first-of-type{border-top:1px solid var(--line)}
+.job-meta{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);line-height:1.9}
+.job-meta .tag{display:inline-block;color:var(--accent);border:1px solid var(--accent);padding:2px 5px;margin-top:6px}
+.job h3{margin:0;font-size:clamp(19px,1.7vw,23px);line-height:1.25;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.org{margin:6px 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);line-height:1.7}
+.job ul{margin:0;padding-left:17px}
+.job li{margin:0 0 6px;font-size:14.5px;line-height:1.55;color:var(--body)}
+.job li::marker{color:var(--accent)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.proj{background:var(--panel);padding:clamp(20px,2.4vw,28px);display:flex;flex-direction:column;gap:12px;min-width:0}
+.proj-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.proj-no{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.08em}
+.status{font-family:var(--mono);font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);border:1px solid var(--line);padding:4px 6px;white-space:nowrap}
+.proj h3{margin:0;font-size:clamp(18px,1.55vw,21px);line-height:1.25;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.proj p{margin:0;font-size:14px;line-height:1.55;color:var(--body)}
+.proj dl{display:flex;justify-content:space-between;gap:12px;margin:auto 0 0;padding-top:14px;border-top:1px solid var(--soft)}
+.proj dt{font-family:var(--mono);font-size:8.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);line-height:1.6}
+.proj dd{margin:0;font-family:var(--mono);font-size:10.5px;color:var(--ink);text-align:right;line-height:1.6}
+.photos{display:grid;grid-template-columns:7fr 5fr;gap:clamp(20px,3vw,32px);align-items:start}
+figure{margin:0;min-width:0}
+figure img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:#141416;border:1px solid var(--line)}
+figure:not(.photo-b) img{aspect-ratio:4/3}
+.photo-b{margin-top:clamp(28px,7vw,96px)}
+figcaption{display:flex;gap:12px;margin-top:11px;font-size:12.5px;line-height:1.5;color:var(--muted)}
+.fig-no{font-family:var(--mono);font-size:9px;letter-spacing:.1em;color:var(--accent);white-space:nowrap;padding-top:2px}
+.quotes{display:grid;grid-template-columns:3fr 9fr;gap:clamp(20px,4vw,48px);margin-top:clamp(48px,6vw,72px)}
+.quotes .label{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.8;padding-top:8px}
+blockquote{margin:0}
+blockquote p{margin:0;font-family:var(--serif);font-size:clamp(22px,2.8vw,36px);line-height:1.28;color:var(--ink);letter-spacing:-.01em;max-width:30ch}
+.attr{margin:18px 0 0;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.9}
+.attr b{color:var(--body);font-weight:400}
+.level{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:13px;color:var(--accent);white-space:nowrap}
+.meter{width:96px;height:4px;background:#2b2b2f;display:inline-block;flex:0 0 auto}
+.meter span{display:block;height:100%;background:var(--accent)}
+.cert-status{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.cert-status.ok{color:var(--accent)}
+.cert-status.off{color:var(--muted)}
+.contact{display:grid;grid-template-columns:6fr 6fr;gap:clamp(28px,5vw,64px);align-items:start}
+.contact h3{margin:0 0 14px;font-size:clamp(26px,3.4vw,42px);line-height:1.1;font-weight:600;letter-spacing:-.03em;color:var(--ink)}
+.contact .intro{margin:0}
+.contact-list{border-top:1px solid var(--line)}
+.contact-list div{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--soft)}
+.contact-list dt{font-family:var(--mono);font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.contact-list dd{margin:0;font-size:15px;line-height:1.5;color:var(--ink)}
+.contact-list dd span{color:var(--muted);font-size:13px}
+.foot{border-top:1px solid var(--line);margin-top:clamp(56px,8vw,104px);padding:30px 0 54px}
+.foot-in{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start}
+.foot p{margin:0 0 6px;font-family:var(--mono);font-size:10px;letter-spacing:.05em;line-height:1.9;color:var(--muted);max-width:62ch}
+.foot p b{color:var(--ink);font-weight:500}
+.foot .stamp{text-align:right;font-family:var(--mono);font-size:10px;letter-spacing:.1em;line-height:1.9;color:var(--muted);text-transform:uppercase}
+.foot .stamp span{color:var(--accent)}
+@media (max-width:900px){
+.hero-body{grid-template-columns:1fr;align-items:start}
+.now{max-width:460px}
+.about{grid-template-columns:1fr}
+.projects{grid-template-columns:1fr}
+.photos{grid-template-columns:1fr}
+.photo-b{margin-top:0}
+.quotes{grid-template-columns:1fr;gap:14px}
+.contact{grid-template-columns:1fr}
+.sec-note{display:none}
+.sec-head{grid-template-columns:36px 1fr}
+.job{grid-template-columns:1fr;gap:8px}
+.job-meta{display:flex;gap:12px;align-items:center;line-height:1.6}
+.job-meta .tag{margin-top:0}
+}
+@media (max-width:720px){
+.tbl thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.tbl,.tbl tbody,.tbl tr,.tbl td{display:block}
+.tbl tr{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tbl td{padding:0;border:0;font-size:14px}
+.tbl td::before{content:attr(data-label);display:block;margin-bottom:3px;font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.tbl td:first-child{grid-column:1/-1;font-size:16px;line-height:1.35}
+.tbl td:first-child::before{display:none}
+.tbl td:last-child{grid-column:1/-1}
+.tbl .note{font-size:13px}
+.ledger tr{grid-template-columns:repeat(3,1fr)}
+.level{gap:8px}
+.meter{width:64px}
+.stat{padding:18px 14px}
+.stat-num{font-size:clamp(26px,7.4vw,34px)}
+.stat-label{font-size:8.5px;letter-spacing:.1em}
+.stat-note{font-size:12px}
+.foot-in{grid-template-columns:1fr}
+.foot .stamp{text-align:left}
+.contact-list div{grid-template-columns:96px 1fr}
+.contact h3{font-size:clamp(26px,8vw,34px)}
+}
+@media (max-width:520px){
+.stats{grid-template-columns:repeat(2,1fr)}
+.nav{gap:8px 14px}
+.nav a{font-size:9px;letter-spacing:.08em}
+.brand-txt b{font-size:10px}
+.hero-top{gap:10px}
+.eyebrow{font-size:9px;letter-spacing:.12em}
+.chip{font-size:8px;padding:4px 6px}
+.role{font-size:10px;letter-spacing:.07em}
+.role .sep{padding:0 4px}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://matthewtjandera.online/" />
-    <meta property="og:title" content="Matthew Tjandera — Portfolio" />
-    <meta property="og:description" content="IS student at SMU. 1st place hackathon winner, data builder, and AI evaluator. 7 hackathons, 3 finalist placements, 11,000+ students impacted." />
-    <meta property="og:image" content="https://matthewtjandera.online/matthew.jpeg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:site_name" content="Matthew Tjandera" />
+<header class="site-head">
+<div class="wrap head-in">
+<a class="brand" href="#top" aria-label="Matthew Tjandera, corrected edition, back to top">
+<span class="brand-mark">MT</span>
+<span class="brand-txt"><b>Matthew Tjandera</b><small>Corrected edition</small></span>
+</a>
+<nav class="nav" aria-label="Sections">
+<a href="#about">About</a>
+<a href="#ledger">Ledger</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#photos">Photos</a>
+<a href="#skills">Skills</a>
+<a href="#certs">Certs</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Matthew Tjandera — Portfolio" />
-    <meta name="twitter:description" content="IS student at SMU. 1st place hackathon winner, data builder &amp; AI evaluator." />
-    <meta name="twitter:image" content="https://matthewtjandera.online/matthew.jpeg" />
+<main id="main">
+<section class="hero wrap" aria-labelledby="name">
+<div class="hero-top">
+<p class="eyebrow">Portfolio, corrected edition. Singapore. 30 November 2026.</p>
+<span class="chip">Self-audited</span>
+</div>
+<h1 id="name"><span>Matthew</span><span>Tjandera<span class="dot">.</span></span></h1>
+<p class="role">Ferrero Distribution Analyst<span class="sep">·</span>Feed Evaluator<span class="sep">·</span>Builder (unconfirmed)</p>
+<div class="hero-body">
+<p class="lede">First-year Information Systems student at Singapore Management University. The previous page reported 11,000 students impacted. This page reports the tray.</p>
+<dl class="now">
+<div><dt>Based</dt><dd>Block 15, Singapore</dd></div>
+<div><dt>Studying</dt><dd>Information Systems, Year 1</dd></div>
+<div><dt>Currently</dt><dd class="live">Horizontal, holding a phone.</dd></div>
+<div><dt>Availability</dt><dd>Group chat, after 1 a.m.</dd></div>
+</dl>
+</div>
 
-    <!-- SEO -->
-    <meta name="author" content="Matthew Tjandera" />
-    <meta name="keywords" content="Matthew Tjandera, SMU, Information Systems, Data Science, Portfolio, Hackathon, Singapore, Data Analytics, Python" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Barlow+Condensed:wght@600;700&family=Bebas+Neue&family=Dancing+Script:wght@700&family=Inter:wght@400;500;600;700&family=Permanent+Marker&family=Playfair+Display:wght@700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<div class="stats" role="list" aria-label="Corrected headline figures">
+<div class="stat" role="listitem">
+<span class="stat-num">11,000<em>+</em></span>
+<span class="stat-label">kcal claimed</span>
+<span class="stat-note">Carried over from the original page.</span>
+</div>
+<div class="stat" role="listitem">
+<span class="stat-num">1,752</span>
+<span class="stat-label">kcal handled</span>
+<span class="stat-note">24 units at 73 kcal. One eaten during inspection.</span>
+</div>
+<div class="stat" role="listitem">
+<span class="stat-num">7</span>
+<span class="stat-label">hackathons entered</span>
+<span class="stat-note">Zero submissions. Entry is not attendance.</span>
+</div>
+<div class="stat" role="listitem">
+<span class="stat-num">1<em>st</em></span>
+<span class="stat-label">place finish</span>
+<span class="stat-note">Category: Best Use of a Bed.</span>
+</div>
+</div>
+</section>
+
+<section class="section wrap" id="about" aria-labelledby="about-h">
+<div class="sec-head">
+<span class="sec-no">01</span>
+<h2 id="about-h">About</h2>
+<span class="sec-note">Statement of record</span>
+</div>
+<div class="about">
+<div>
+<p>Matthew is a first-year Information Systems student at Singapore Management University. His profile lists three roles: Data Analyst, AI Evaluator, and Builder. He has opened a CSV file. The rest of each title is under review.</p>
+<p>The 11,000 students come from a post that reached 11,000 accounts. Reach is not impact, and accounts are not students. The post was about a hackathon. It has 41 likes, 3 of them from relatives.</p>
+<p>He is not difficult to find. He is usually in the common room with the tray, or on the bed with the phone. Both locations are documented below.</p>
+</div>
+<aside class="pull">
+<span class="label">Position</span>
+<p>The tray is real. The rest of the page is a correction.</p>
+</aside>
+</div>
+</section>
+
+<section class="section wrap" id="ledger" aria-labelledby="ledger-h">
+<div class="sec-head">
+<span class="sec-no">02</span>
+<h2 id="ledger-h">Ledger</h2>
+<span class="sec-note">Checked 30.11.2026</span>
+</div>
+<p class="intro">Figures were checked against the photographs, the group chat, and one conversation near a lift. Where the original page and the evidence disagree, the evidence is printed.</p>
+<table class="tbl ledger">
+<caption class="skip">Corrections to the published record</caption>
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Claimed</th><th scope="col">Verified</th><th scope="col">Variance</th><th scope="col">Note</th></tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Students impacted</td>
+<td class="v" data-label="Claimed">11,000+</td>
+<td class="v" data-label="Verified">0</td>
+<td class="m" data-label="Variance">-11,000</td>
+<td class="note" data-label="Note">Impressions on one post. None were consulted.</td>
+</tr>
+<tr>
+<td data-label="Item">Calories handled</td>
+<td class="v" data-label="Claimed">11,000+</td>
+<td class="v" data-label="Verified">1,752</td>
+<td class="m" data-label="Variance">-9,248</td>
+<td class="note" data-label="Note">24 units at 73 kcal. One eaten during inspection.</td>
+</tr>
+<tr>
+<td data-label="Item">Hackathons entered</td>
+<td class="v" data-label="Claimed">7</td>
+<td class="v" data-label="Verified">7</td>
+<td class="m" data-label="Variance">0</td>
+<td class="note" data-label="Note">Registrations. Two opening ceremonies attended.</td>
+</tr>
+<tr>
+<td data-label="Item">Hackathon submissions</td>
+<td class="v" data-label="Claimed">unreported</td>
+<td class="v" data-label="Verified">0</td>
+<td class="m" data-label="Variance">n/a</td>
+<td class="note" data-label="Note">The repositories are empty, not private.</td>
+</tr>
+<tr>
+<td data-label="Item">Finalist placements</td>
+<td class="v" data-label="Claimed">3</td>
+<td class="v" data-label="Verified">3</td>
+<td class="m" data-label="Variance">0</td>
+<td class="note" data-label="Note">Teams of five. Matthew prepared the slides.</td>
+</tr>
+<tr>
+<td data-label="Item">1st place wins</td>
+<td class="v" data-label="Claimed">1</td>
+<td class="v" data-label="Verified">1</td>
+<td class="m" data-label="Variance">0</td>
+<td class="note" data-label="Note">Category: Best Use of a Bed. Solo entry.</td>
+</tr>
+<tr>
+<td data-label="Item">Chocolate units handled</td>
+<td class="v" data-label="Claimed">unreported</td>
+<td class="v" data-label="Verified">24</td>
+<td class="m" data-label="Variance">n/a</td>
+<td class="note" data-label="Note">23 remain. Variance: one unit, cause known.</td>
+</tr>
+<tr>
+<td data-label="Item">Hours horizontal, daily</td>
+<td class="v" data-label="Claimed">unreported</td>
+<td class="v" data-label="Verified">6 to 9</td>
+<td class="m" data-label="Variance">n/a</td>
+<td class="note" data-label="Note">Measured from the bed. See Fig. 2.</td>
+</tr>
+</tbody>
+</table>
+<p class="method">Method: counted once, by hand, at 11 p.m. No error bars: there is one data point. The tray was not weighed.</p>
+</section>
+
+<section class="section wrap" id="experience" aria-labelledby="exp-h">
+<div class="sec-head">
+<span class="sec-no">03</span>
+<h2 id="exp-h">Experience</h2>
+<span class="sec-note">Three roles, one unpaid</span>
+</div>
+
+<article class="job">
+<div class="job-meta">
+<div>Sep 2025 to present</div>
+<span class="tag">Current</span>
+</div>
+<div>
+<h3>Ferrero Distribution Analyst</h3>
+<p class="org">Common Room, Block 15</p>
+<ul>
+<li>Maintained custody of 24 gold-wrapped units in a clear plastic tray.</li>
+<li>Ran quality control on unit 1. It passed. It did not return to stock.</li>
+<li>Kept pink scissors and one white tissue within reach for the full shift.</li>
+<li>Reconciled stock at close: 23 units. The variance is documented in the photograph.</li>
+</ul>
+</div>
+</article>
+
+<article class="job">
+<div class="job-meta">2023 to present</div>
+<div>
+<h3>Feed Evaluator</h3>
+<p class="org">Remote, mostly horizontal</p>
+<ul>
+<li>Reviewed short-form video for 6 to 9 hours per day.</li>
+<li>Rated each post internally. Ratings were not logged, so none can be audited.</li>
+<li>Kept a personal record of the best posts. The record is the phone.</li>
+<li>Produced no output for any stakeholder. No stakeholder requested output.</li>
+</ul>
+</div>
+</article>
+
+<article class="job">
+<div class="job-meta">2024 to present</div>
+<div>
+<h3>Builder, Title Pending</h3>
+<p class="org">Desk, then bed</p>
+<ul>
+<li>Opened a Python file. Installed Python twice, to be sure.</li>
+<li>Assembled one shelf. Read the instructions afterwards, as a check.</li>
+<li>Shipped one portfolio. It was not approved.</li>
+</ul>
+</div>
+</article>
+</section>
+
+<section class="section wrap" id="projects" aria-labelledby="proj-h">
+<div class="sec-head">
+<span class="sec-no">04</span>
+<h2 id="proj-h">Projects</h2>
+<span class="sec-note">Selected work</span>
+</div>
+<div class="projects">
+<article class="proj">
+<div class="proj-top"><span class="proj-no">P.01</span><span class="status">Deployed</span></div>
+<h3>Ferrero Inventory System</h3>
+<p>A single clear tray, 24 compartments, no database. Stock is checked by eye. The system has never lost a unit it could see.</p>
+<dl><dt>Outcome</dt><dd>23 units at close</dd></dl>
+</article>
+<article class="proj">
+<div class="proj-top"><span class="proj-no">P.02</span><span class="status">Archived</span></div>
+<h3>Hackathon Registration Pipeline</h3>
+<p>Seven events, seven sign-ups, one shared spreadsheet. The pipeline ran without error. Nothing was built, which was within scope.</p>
+<dl><dt>Outcome</dt><dd>0 commits, 2 lanyards</dd></dl>
+</article>
+<article class="proj">
+<div class="proj-top"><span class="proj-no">P.03</span><span class="status">In production</span></div>
+<h3>Bed to Phone Interface</h3>
+<p>A daily evaluation of short-form video from a seated position. Latency is immediate. The user smiles at the screen, which is the success metric.</p>
+<dl><dt>Outcome</dt><dd>6 to 9 hours daily</dd></dl>
+</article>
+</div>
+</section>
+
+<section class="section wrap" id="photos" aria-labelledby="photos-h">
+<div class="sec-head">
+<span class="sec-no">05</span>
+<h2 id="photos-h">Photos</h2>
+<span class="sec-note">Exhibits A and B</span>
+</div>
+<p class="intro">Both images were taken on the phone that is the subject of Fig. 2. Neither was staged for this page, which is the problem.</p>
+<div class="photos">
+<figure>
+<img src="/assets/pic1.jpg" width="1600" height="1200" loading="lazy" alt="A young man in a white t-shirt and glasses is behind a white table, holding a clear tray of gold-wrapped Ferrero Rocher chocolates. A hand in the foreground holds one unwrapped chocolate. Pink scissors and a white tissue sit on the table.">
+<figcaption><span class="fig-no">FIG. 1</span><span>Full inventory at intake: 24 units. One is already in a hand.</span></figcaption>
+</figure>
+<figure class="photo-b">
+<img src="/assets/pic2.jpg" width="1200" height="1600" loading="lazy" alt="A young man with black hair and round glasses, wearing a white t-shirt and beige shorts, sits cross-legged on a grey bed holding a phone in both hands and smiling at the screen. Behind him are a wooden desk with a black laptop and a gooseneck lamp, a water bottle, a green jacket on a chair, shelves, and a whiteboard with a colour chart.">
+<figcaption><span class="fig-no">FIG. 2</span><span>Field conditions. The subject reports that this is research.</span></figcaption>
+</figure>
+</div>
+
+<div class="quotes">
+<div class="label">Testimonial<br>One (1)</div>
+<blockquote>
+<p>He is very focused. I have seen him focus for six hours without moving.</p>
+<p class="attr"><b>Corridor resident, Block 15.</b> Name withheld at his own request.<br>Collected once, verbally, near a lift.</p>
+</blockquote>
+</div>
+</section>
+
+<section class="section wrap" id="skills" aria-labelledby="skills-h">
+<div class="sec-head">
+<span class="sec-no">06</span>
+<h2 id="skills-h">Skills</h2>
+<span class="sec-note">Self-rated, as is tradition</span>
+</div>
+<table class="tbl skill">
+<caption class="skip">Skills with self-ratings and evidence</caption>
+<thead>
+<tr><th scope="col">Skill</th><th scope="col">Self-rating</th><th scope="col">Evidence</th></tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Skill">Chocolate logistics</td>
+<td data-label="Self-rating"><span class="level">9/10 <span class="meter" aria-hidden="true"><span style="width:90%"></span></span></span></td>
+<td class="note" data-label="Evidence">Fig. 1. No units lost in transit.</td>
+</tr>
+<tr>
+<td data-label="Skill">Feed evaluation</td>
+<td data-label="Self-rating"><span class="level">10/10 <span class="meter" aria-hidden="true"><span style="width:100%"></span></span></span></td>
+<td class="note" data-label="Evidence">Ongoing since 2023. Unpaid.</td>
+</tr>
+<tr>
+<td data-label="Skill">Slide design</td>
+<td data-label="Self-rating"><span class="level">7/10 <span class="meter" aria-hidden="true"><span style="width:70%"></span></span></span></td>
+<td class="note" data-label="Evidence">Three finalist decks. Content supplied by others.</td>
+</tr>
+<tr>
+<td data-label="Skill">Python</td>
+<td data-label="Self-rating"><span class="level">3/10 <span class="meter" aria-hidden="true"><span style="width:30%"></span></span></span></td>
+<td class="note" data-label="Evidence">Installed twice. Used once.</td>
+</tr>
+<tr>
+<td data-label="Skill">SQL</td>
+<td data-label="Self-rating"><span class="level">2/10 <span class="meter" aria-hidden="true"><span style="width:20%"></span></span></span></td>
+<td class="note" data-label="Evidence">Can pronounce it without hesitation.</td>
+</tr>
+<tr>
+<td data-label="Skill">Horizontal endurance</td>
+<td data-label="Self-rating"><span class="level">10/10 <span class="meter" aria-hidden="true"><span style="width:100%"></span></span></span></td>
+<td class="note" data-label="Evidence">Fig. 2. Sustained.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="section wrap" id="certs" aria-labelledby="certs-h">
+<div class="sec-head">
+<span class="sec-no">07</span>
+<h2 id="certs-h">Certs</h2>
+<span class="sec-note">Paper trail</span>
+</div>
+<table class="tbl certs">
+<caption class="skip">Certifications and their status</caption>
+<thead>
+<tr><th scope="col">Certification</th><th scope="col">Issuer</th><th scope="col">Status</th><th scope="col">Note</th></tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Certification">Ferrero Product Familiarity</td>
+<td data-label="Issuer">Self-issued</td>
+<td class="cert-status ok" data-label="Status">Valid</td>
+<td class="note" data-label="Note">No expiry. No assessment.</td>
+</tr>
+<tr>
+<td data-label="Certification">Hackathon Participation</td>
+<td data-label="Issuer">Various organisers</td>
+<td class="cert-status warn" data-label="Status">Attendance only</td>
+<td class="note" data-label="Note">Certificates pending since 2024.</td>
+</tr>
+<tr>
+<td data-label="Certification">Google Data Analytics</td>
+<td data-label="Issuer">Coursera</td>
+<td class="cert-status warn" data-label="Status">In progress</td>
+<td class="note" data-label="Note">Module 1 of 8. Enrolled since March.</td>
+</tr>
+<tr>
+<td data-label="Certification">Basic First Aid</td>
+<td data-label="Issuer">Secondary school</td>
+<td class="cert-status off" data-label="Status">Expired 2022</td>
+<td class="note" data-label="Note">Recovery position retained.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="section wrap" id="contact" aria-labelledby="contact-h">
+<div class="sec-head">
+<span class="sec-no">08</span>
+<h2 id="contact-h">Contact</h2>
+<span class="sec-note">Response times approximate</span>
+</div>
+<div class="contact">
+<div>
+<h3>Group chat first. Email only when it becomes a problem.</h3>
+<p class="intro">The fastest channel is the group chat. The second fastest is standing outside his room. He reads the chat at 1 a.m. and replies as if it is midday.</p>
+</div>
+<dl class="contact-list">
+<div><dt>Group chat</dt><dd>Preferred. <span>Read at 1 a.m.</span></dd></div>
+<div><dt>Voice note</dt><dd>Accepted. <span>Eleven minutes, forty seconds on topic.</span></dd></div>
+<div><dt>Email</dt><dd>On request. <span>He will ask why.</span></dd></div>
+<div><dt>Location</dt><dd>Block 15 common room. <span>Ask for the tray.</span></dd></div>
+</dl>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+<div class="wrap foot-in">
+<div>
+<p><b>This page was not approved by Matthew Tjandera.</b> Published 30 November 2026. The 1st place win is not in dispute.</p>
+<p>Corrections may be sent to the group chat and will be read at 1 a.m. No students were impacted.</p>
+</div>
+<div class="stamp">
+<span>MT / REV. 02</span><br>
+Supersedes original<br>
+Audit: complete
+</div>
+</div>
+</footer>
+</body>
 </html>
